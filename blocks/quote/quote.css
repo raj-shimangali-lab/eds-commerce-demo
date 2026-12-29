@@ -1,0 +1,29 @@
+.quote {
+  margin: 24px 0;
+  padding: 24px;
+  background-color: var(--light-color);
+}
+
+.quote .quote-text blockquote {
+  margin: 0;
+  font-size: var(--heading-font-size-s);
+  line-height: 1.4;
+}
+
+.quote .quote-author {
+  margin-top: 16px;
+  color: var(--dark-color);
+  font-size: var(--body-font-size-xs);
+  font-style: italic;
+}
+
+.quote .quote-author > div::before {
+  content: "— ";
+}
+
+@media (width >= 900px) {
+  .quote {
+    margin: 32px 0;
+    padding: 32px;
+  }
+}
